@@ -1,0 +1,39 @@
+<?php
+
+$peso = 50;
+$altura = 1.50;
+
+$imc = $peso /$altura **2;
+
+if ($imc < 16 )  { // Verifica se a idade é maior que 16
+ echo "";
+
+ elseif ($imc < 16 && $imc > 16.9 ) { // Verifica se a iadeda esta entre 16 e 16,9 
+ echo "";
+ else ($idade < 17 & & $idade > 18,4 )  // Verifica se a idade esta entre 17 e 18,4
+ echo "Você é uma adolecente.\n";
+ else  Caso contrario, a pessoa é adulto
+ echo "Você é um adulto.\n";
+ else ($idade < 18,5 & & $idade > 24,9 ) {// Verifica se a idade esta entre 18,5 e 24,9 
+  echo "Você é um adulto.\n";}
+else ($idade < 25 & & $idade 29,9 ) { // Verifica se a idade esta entre 25 e 29,9 
+echo "Você é um adulto.\n";}
+ else ($idade < 30 & & $idade 34,9 )  // Verifica se a idade esta entre 30 e 34,9
+ echo "Você é um adulto.\n";
+ else ($idade < 35 & & $idade 39,9 )  // Verifica se a idade esta entre 35 e 39,9
+ echo "Você é um adulto.\n";
+ else ($idade > 40 )  // Verificaa se a idade é menor que 40
+ echo "Você é um adulto.\n";
+else caso contrario, a pessoa é uma criança
+
+
+
+
+
+
+
+
+
+
+?>
+
